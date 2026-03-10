@@ -5,17 +5,17 @@ A JavaFX desktop application designed to streamline and manage blood donation re
 
 ##  Project Showcase
 Since this is a desktop application, you can see the interface design below:
-### 1️⃣ The Blood Donation Interface (Default)
+### 1️ The Blood Donation Interface (Default)
 When the application first launches, it presents two distinct sections: Registration and Appointment Booking
 
 <img width="514" height="526" alt="image" src="https://github.com/user-attachments/assets/1f696d5d-440b-41ef-8517-36255158d6a4" />
 
-### 2️⃣ Filled Form and Booking
+### 2️ Filled Form and Booking
 The user fills in their details (e.g., *test, Age 20, A+*) and proceeds to book an appointment (e.g., at *Central Blood Bank in Medinah*)
 
 <img width="510" height="565" alt="image" src="https://github.com/user-attachments/assets/85fc7345-e7bc-4db6-8cea-3aa0ffccf781" />
 
-### 3️⃣ Step 3: Appointment Confirmed!
+### 3️ Step 3: Appointment Confirmed!
 Once "Book Appointment" is clicked, a clear confirmation window appears summarizing the donor's information and booking details.
 
 <img width="289" height="432" alt="image" src="https://github.com/user-attachments/assets/553b8756-3b97-4c92-9cd1-918a1a08e2d1" />
